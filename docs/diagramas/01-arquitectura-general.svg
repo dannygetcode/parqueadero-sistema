@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1640" height="820" viewBox="0 0 1640 820">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#13232B" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#13232B"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#13232B" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#13232B"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#13232B" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M30,70 L46,54 H376 V244 L360,260" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<path d="M360,70 L376,54" stroke="#13232B" stroke-width="1.4"/>
+<rect x="30" y="70" width="330" height="190" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<text x="195.0" y="92.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«device»</text>
+<text x="195.0" y="111.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Teléfono Android</text>
+<rect x="55" y="150" width="270" height="80" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<rect x="299" y="158" width="16" height="20" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="295" y="162" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="295" y="170" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<text x="190.0" y="175.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="190.0" y="194.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">App móvil Cupo</text>
+<text x="190.0" y="213.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">Kotlin, Jetpack Compose</text>
+<path d="M30,330 L46,314 H376 V484 L360,500" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<path d="M360,330 L376,314" stroke="#13232B" stroke-width="1.4"/>
+<rect x="30" y="330" width="330" height="170" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<text x="195.0" y="352.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«device»</text>
+<text x="195.0" y="371.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Navegador del administrador</text>
+<rect x="55" y="400" width="270" height="70" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<rect x="299" y="408" width="16" height="20" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="295" y="412" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="295" y="420" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<text x="190.0" y="420.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="190.0" y="439.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Interfaz del panel</text>
+<text x="190.0" y="458.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">React en el navegador</text>
+<path d="M30,570 L46,554 H376 V754 L360,770" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<path d="M360,570 L376,554" stroke="#13232B" stroke-width="1.4"/>
+<rect x="30" y="570" width="330" height="200" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<text x="195.0" y="592.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«execution environment»</text>
+<text x="195.0" y="611.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Servidor Node.js</text>
+<rect x="55" y="650" width="270" height="90" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<rect x="299" y="658" width="16" height="20" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="295" y="662" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="295" y="670" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<text x="190.0" y="670.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="190.0" y="689.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Panel Cupo (BFF)</text>
+<text x="190.0" y="708.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">Next.js 16, route handlers</text>
+<text x="190.0" y="727.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">lista blanca de 30 rutas</text>
+<polyline points="190,470 190,650" fill="none" stroke="#13232B" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="202.0" y="524.0" width="154.7" height="17.0" fill="#fff"/>
+<text x="205.0" y="535.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="start" fill="#13232B">HTTPS, cookie httpOnly</text>
+<path d="M470,40 L486,24 H1626 V764 L1610,780" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<path d="M1610,40 L1626,24" stroke="#13232B" stroke-width="1.4"/>
+<rect x="470" y="40" width="1140" height="740" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<text x="1040.0" y="62.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«execution environment»</text>
+<text x="1040.0" y="81.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Docker Compose (backend/docker-compose.yml)</text>
+<path d="M540,120 H876 L890,134 V212 H540 Z" fill="#FFF8E6" stroke="#13232B" stroke-width="1.2"/>
+<path d="M876,120 V134 H890" fill="none" stroke="#13232B" stroke-width="1.1"/>
+<text x="550.0" y="142.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#13232B">Solo la API publica un puerto, y por</text>
+<text x="550.0" y="160.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#13232B">defecto solo en 127.0.0.1:8080. db, ocr</text>
+<text x="550.0" y="178.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#13232B">y pronostico quedan en la red interna.</text>
+<rect x="540" y="330" width="260" height="100" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<rect x="774" y="338" width="16" height="20" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="770" y="342" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="770" y="350" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<text x="670.0" y="355.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="670.0" y="374.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">API REST</text>
+<text x="670.0" y="393.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">Spring Boot 3.5, Java 17</text>
+<text x="670.0" y="412.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">servicio backend, :8080</text>
+<path d="M1060,152 V258 A120.0,12 0 0 0 1300,258 V152" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<ellipse cx="1180.0" cy="152" rx="120.0" ry="12" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<text x="1180.0" y="198.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«database»</text>
+<text x="1180.0" y="217.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">PostgreSQL 15</text>
+<text x="1180.0" y="236.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">servicio db, :5432</text>
+<rect x="1060" y="340" width="240" height="80" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<rect x="1274" y="348" width="16" height="20" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1270" y="352" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1270" y="360" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<text x="1180.0" y="365.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="1180.0" y="384.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Servicio OCR</text>
+<text x="1180.0" y="403.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">servicio ocr, :5000</text>
+<rect x="1060" y="520" width="240" height="90" rx="0" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<rect x="1274" y="528" width="16" height="20" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1270" y="532" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1270" y="540" width="8" height="4" fill="#FFFFFF" stroke="#13232B" stroke-width="1.1"/>
+<text x="1180.0" y="540.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="1180.0" y="559.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">Pronóstico</text>
+<text x="1180.0" y="578.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">FastAPI, Python 3.12</text>
+<text x="1180.0" y="597.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">servicio pronostico, :8000</text>
+<path d="M1360,150 H1564 L1580,166 V230 H1360 Z" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<path d="M1564,150 V166 H1580" fill="none" stroke="#13232B" stroke-width="1.2"/>
+<text x="1470.0" y="175.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«volume»</text>
+<text x="1470.0" y="194.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">pgdata</text>
+<text x="1470.0" y="213.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">datos de PostgreSQL</text>
+<path d="M540,600 H784 L800,616 V680 H540 Z" fill="#FFFFFF" stroke="#13232B" stroke-width="1.4"/>
+<path d="M784,600 V616 H800" fill="none" stroke="#13232B" stroke-width="1.2"/>
+<text x="670.0" y="625.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">«volume»</text>
+<text x="670.0" y="644.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#13232B">uploads</text>
+<text x="670.0" y="663.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#13232B">comprobantes de pago</text>
+<polyline points="325,190 420,190 420,355 540,355" fill="none" stroke="#13232B" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="335.2" y="169.0" width="73.6" height="17.0" fill="#fff"/>
+<text x="372.0" y="180.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#13232B">HTTP + JWT</text>
+<polyline points="325,695 440,695 440,405 540,405" fill="none" stroke="#13232B" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="403.2" y="549.0" width="73.6" height="17.0" fill="#fff"/>
+<text x="440.0" y="560.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#13232B">HTTP + JWT</text>
+<polyline points="800,350 930,350 930,205 1060,205" fill="none" stroke="#13232B" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="893.2" y="267.0" width="73.6" height="17.0" fill="#fff"/>
+<text x="930.0" y="278.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#13232B">JDBC :5432</text>
+<polyline points="800,380 1060,380" fill="none" stroke="#13232B" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="893.2" y="369.0" width="73.6" height="17.0" fill="#fff"/>
+<text x="930.0" y="380.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#13232B">HTTP :5000</text>
+<polyline points="800,410 990,410 990,565 1060,565" fill="none" stroke="#13232B" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="953.2" y="479.0" width="73.6" height="17.0" fill="#fff"/>
+<text x="990.0" y="490.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#13232B">HTTP :8000</text>
+<polyline points="1300,565 1330,565 1330,245 1300,245" fill="none" stroke="#13232B" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="1337.0" y="394.0" width="134.4" height="17.0" fill="#fff"/>
+<text x="1340.0" y="405.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="start" fill="#13232B">SQL :5432 (lectura)</text>
+<polyline points="1300,190 1360,190" fill="none" stroke="#13232B" stroke-width="1.30" stroke-dasharray="6 4"/>
+<polyline points="670,430 670,600" fill="none" stroke="#13232B" stroke-width="1.30" stroke-dasharray="6 4"/>
+<rect x="682.0" y="504.0" width="87.1" height="17.0" fill="#fff"/>
+<text x="685.0" y="515.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="start" fill="#13232B">/app/uploads</text>
+<text x="820.0" y="806.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#4B5B63">Diagrama de despliegue del sistema. Flechas abiertas: llamadas entre componentes. Líneas punteadas: volúmenes montados.</text>
+</svg>

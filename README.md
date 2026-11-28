@@ -24,20 +24,9 @@ Cada carpeta tiene su propio README con la arquitectura, los diagramas y las ins
 
 ## Arquitectura general
 
-```mermaid
-flowchart LR
-    app["App móvil<br/>(Android)"] -->|HTTP + JWT| api
-    panel["Panel web<br/>(Next.js, BFF)"] -->|HTTP + JWT| api
-    subgraph compose["Docker Compose (backend/)"]
-        api["API REST<br/>Spring Boot"]
-        db[("PostgreSQL 15")]
-        ocr["Servicio OCR"]
-        pron["Pronóstico<br/>FastAPI"]
-        api --> db
-        api --> ocr
-        api --> pron
-    end
-```
+El diagrama de despliegue muestra dónde corre cada parte. Los dos clientes, la app en el teléfono y el panel en un servidor Node.js, hablan con la API por HTTP con JWT. Todo lo demás vive en Docker Compose. Solo la API publica un puerto. PostgreSQL, el OCR y el pronóstico quedan en la red interna, y el pronóstico lee la base directamente para calcular sus modelos.
+
+![Diagrama de despliegue del sistema](docs/diagramas/01-arquitectura-general.svg)
 
 - La **app móvil** la usan los usuarios para activar su cuenta, abrir la puerta, pagar la mensualidad y ver su actividad.
 - El **panel web** lo usa el administrador para gestionar usuarios, revisar pagos, controlar la puerta y ver la analítica. El navegador nunca habla directo con la API: las llamadas salen del servidor de Next.js.
