@@ -1,6 +1,6 @@
 # Cupo, panel de administración del parqueadero
 
-Panel web para administrar un parqueadero pequeño de 6 cupos de carro y 1 de moto. Desde aquí el administrador gestiona usuarios, revisa pagos, controla la puerta y consulta la analítica con pronóstico. Es el cliente del backend Spring Boot del proyecto ([Back_End_Parqueadero_App](https://github.com/dannygetcode/Back_End_Parqueadero_App)).
+Panel web para administrar un parqueadero pequeño de 6 cupos de carro y 1 de moto. Desde aquí el administrador gestiona usuarios, revisa pagos, controla la puerta y consulta la analítica con pronóstico. Es el cliente del backend Spring Boot del proyecto ([`backend/`](../backend/)).
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)

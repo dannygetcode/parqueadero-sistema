@@ -1,6 +1,6 @@
 # Cupo, app móvil del parqueadero
 
-App Android para los usuarios de un parqueadero de 6 carros y 1 moto. Con ella activan su cuenta, abren la puerta, pagan la mensualidad con un comprobante y revisan su actividad. Está hecha en Kotlin con Jetpack Compose y Material 3, y se conecta al backend Spring Boot del proyecto ([Back_End_Parqueadero_App](https://github.com/dannygetcode/Back_End_Parqueadero_App)).
+App Android para los usuarios de un parqueadero de 6 carros y 1 moto. Con ella activan su cuenta, abren la puerta, pagan la mensualidad con un comprobante y revisan su actividad. Está hecha en Kotlin con Jetpack Compose y Material 3, y se conecta al backend Spring Boot del proyecto ([`backend/`](../backend/)).
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
@@ -60,9 +60,9 @@ Si alguien registra una huella nueva en el teléfono, Android invalida la clave 
 
 ## Requisitos y ejecución
 
-Necesitas Android Studio con JDK 17 y SDK 35. El teléfono debe tener Android 7.0 (API 24) o superior. El backend tiene que estar corriendo (`docker compose up` en su repositorio) y escucha en `127.0.0.1:8080`.
+Necesitas Android Studio con JDK 17 y SDK 35. El teléfono debe tener Android 7.0 (API 24) o superior. El backend tiene que estar corriendo (`docker compose up` dentro de [`backend/`](../backend/)) y escucha en `127.0.0.1:8080`.
 
-1. Abre este repositorio en Android Studio y sincroniza Gradle.
+1. Abre la carpeta `mobile/` (no la raíz del repositorio) en Android Studio y sincroniza Gradle.
 2. En el emulador no hace falta configurar nada, porque la app usa `http://10.0.2.2:8080/`.
 3. En un teléfono real conectado por cable, activa la depuración USB y agrega esta línea a `local.properties`.
    ```

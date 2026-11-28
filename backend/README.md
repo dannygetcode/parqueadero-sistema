@@ -243,7 +243,7 @@ Levanta solo la base con `docker compose up -d db` (publicando el puerto como se
 - `pytest` en `pronostico/` y en `simulador/` no necesita Docker ni base de datos.
 - Las pruebas usan sus propios valores; no leen `.env`.
 
-`.github/workflows/ci.yml` corre en cada push y pull request: `./mvnw -B verify` con Java 17 (Testcontainers usa el Docker del runner) y, en otro job, `pytest` de `pronostico/` y `simulador/` con Python 3.12. El token del workflow solo tiene permiso `contents: read`.
+[`.github/workflows/backend.yml`](../.github/workflows/backend.yml), en la raíz del repositorio, corre en cada push y pull request que toque `backend/`: `./mvnw -B verify` con Java 17 (Testcontainers usa el Docker del runner) y, en otro job, `pytest` de `pronostico/` y `simulador/` con Python 3.12. El token del workflow solo tiene permiso `contents: read`.
 
 ## Documentación
 
